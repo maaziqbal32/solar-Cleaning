@@ -39,18 +39,18 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
-            className="text-4xl sm:text-5xl lg:text-7xl font-display font-bold leading-tight mb-6"
+            className="text-4xl sm:text-5xl lg:text-7xl font-display font-semibold leading-tight mb-6"
           >
-            <span className="text-primary-foreground">Maximize Your</span>
+            <span className="text-primary-foreground font-poppins">Maximize Your</span>
             <br />
-            <span className="text-gradient-gold">Solar Investment</span>
+            <span className="text-gradient-gold font-sans">Solar Investment</span>
           </motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.5 }}
-            className="text-lg sm:text-xl text-sky-light/80 max-w-xl mb-8 font-body"
+            className="text-lg sm:text-xl text-white max-w-xl mb-8 font-body "
           >
             Professional solar panel, window & building cleaning services that boost energy output by up to 30%. Trusted by 2,000+ clients nationwide.
           </motion.p>
@@ -64,7 +64,7 @@ const HeroSection = () => {
             <Button
               size="lg"
               onClick={() => scrollTo("#contact")}
-              className="bg-gold-gradient text-primary font-bold text-lg shadow-gold hover:opacity-90 transition-opacity px-8"
+              className="bg-gold-gradient text-primary font-poppins font-bold text-lg shadow-gold hover:opacity-90 transition-opacity px-8"
             >
               Book Now <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
@@ -72,7 +72,7 @@ const HeroSection = () => {
               size="lg"
               variant="outline"
               onClick={() => scrollTo("#services")}
-              className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 font-semibold text-lg px-8"
+              className="bg-transparent text-primary-foreground hover:bg-primary-foreground/10 font-poppins font-semibold text-lg px-8"
             >
               Our Services
             </Button>

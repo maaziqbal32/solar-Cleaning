@@ -17,7 +17,7 @@ const WhatsAppButton = () => {
       className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] flex items-center justify-center shadow-lg hover:shadow-xl transition-shadow cursor-pointer"
       aria-label="Contact us on WhatsApp"
     >
-      <MessageCircle className="w-7 h-7 text-white" />
+      <img className="w-10 h-10" src="/whatsapp.png" alt="whatsapp"  />
       <motion.span
         animate={{ scale: [1, 1.4, 1] }}
         transition={{ duration: 2, repeat: Infinity }}
