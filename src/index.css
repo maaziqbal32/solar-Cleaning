@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 50% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 50% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 50% 12%;
+
+    --primary: 215 60% 15%;
+    --primary-foreground: 40 100% 97%;
+
+    --secondary: 210 30% 95%;
+    --secondary-foreground: 215 50% 12%;
+
+    --muted: 210 20% 94%;
+    --muted-foreground: 215 15% 50%;
+
+    --accent: 37 92% 55%;
+    --accent-foreground: 215 60% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
+    --ring: 37 92% 55%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --solar-gold: 37 92% 55%;
+    --solar-gold-light: 37 92% 70%;
+    --navy: 215 60% 15%;
+    --navy-light: 215 40% 25%;
+    --sky: 210 80% 65%;
+    --sky-light: 210 80% 85%;
+    --leaf: 145 63% 49%;
+    --leaf-light: 145 63% 70%;
+    --glass: 0 0% 100% / 0.7;
+
+    --gradient-hero: linear-gradient(135deg, hsl(215 60% 15%), hsl(215 40% 25%));
+    --gradient-gold: linear-gradient(135deg, hsl(37 92% 55%), hsl(37 92% 70%));
+    --gradient-sky: linear-gradient(135deg, hsl(210 80% 65%), hsl(210 80% 85%));
+    --shadow-card: 0 4px 24px -4px hsl(215 60% 15% / 0.08);
+    --shadow-card-hover: 0 12px 40px -8px hsl(215 60% 15% / 0.15);
+    --shadow-gold: 0 8px 30px -6px hsl(37 92% 55% / 0.35);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    background: linear-gradient(135deg, hsl(var(--solar-gold)), hsl(var(--solar-gold-light)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-hero-gradient {
+    background: var(--gradient-hero);
+  }
+  .bg-gold-gradient {
+    background: var(--gradient-gold);
+  }
+  .bg-glass {
+    background: hsl(var(--glass));
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+  .shadow-gold {
+    box-shadow: var(--shadow-gold);
+  }
+}
