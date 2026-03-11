@@ -8,35 +8,35 @@ import {
 
 const faqs = [
   {
-    q: "How often should solar panels be cleaned?",
-    a: "Solar panels should ideally be cleaned once a month, and at maximum once every two months to maintain optimal efficiency and energy production",
+    q: "Solar panels ko kitni dafa clean karwana chahiye?",
+    a: "Solar panels ko ideally mahine mein aik dafa clean karwana chahiye, aur maximum do mahine mein aik dafa. Is se panels ki efficiency aur energy production best rehti hai.",
   },
   {
-    q: "Will cleaning really improve my panel efficiency?",
-    a: "Absolutely. Dirty panels can lose up to 30% of their energy output. Regular professional cleaning restores peak performance, saving you money on your energy bill.",
+    q: "Kya cleaning se panel ki efficiency sach mein improve hoti hai?",
+    a: "Bilkul. Gailay panels 30% tak energy output kam kar dete hain. Regular professional cleaning se performance wapas peak par aa jati hai aur aapke energy bill ki bachat hoti hai.",
   },
   {
-    q: "Is the cleaning process safe for my panels?",
-    a: "Yes. We use purified, deionized water with no harsh chemicals. Our trained technicians follow manufacturer guidelines to ensure zero damage and a streak-free finish.",
+    q: "Kya cleaning ka process mere panels ke liye safe hai?",
+    a: "Jee han. Hum purified aur deionized water use karte hain, jis mein koi harsh chemicals nahi hote. Hamare trained technicians manufacturer guidelines follow karte hain taake zero damage ho aur streak-free finish mile.",
   },
   {
-    q: "Do you offer services for commercial and industrial solar farms?",
-    a: "Yes! We service residential, commercial, and industrial installations. From rooftop panels to large-scale solar farms, we have the equipment and expertise for any project.",
+    q: "Kya aap commercial aur industrial solar farms ke liye bhi services dete hain?",
+    a: "Yes! Hum residential, commercial aur industrial installations sab ke liye services dete hain. Rooftop panels se lekar large-scale solar farms tak, humare paas har project ke liye equipment aur expertise maujood hai.",
   },
   {
-    q: "How much does solar panel cleaning cost?",
-    a: "Pricing depends on the number of panels, roof accessibility, and system size. We offer free on-site quotes and transparent pricing with no hidden fees.",
+    q: "Solar panel cleaning ki cost kya hoti hai?",
+    a: "Pricing panels ki tadad, roof ki accessibility aur system size par depend karti hai. Hum free on-site quotes dete hain aur pricing bilkul transparent hai, koi hidden fees nahi.",
   },
   {
-    q: "Are you insured and certified?",
-    a: "Yes. We are fully insured, bonded, and hold industry certifications. Our team undergoes regular safety training and follows all OSHA guidelines.",
+    q: "Kya aap insured aur certified hain?",
+    a: "Jee han. Hum fully insured, bonded hain aur industry certifications rakhte hain. Hamari team regular safety training se guzarti hai aur tamam OSHA guidelines follow karti hai.",
   },
 ];
 
 const FAQSection = () => {
   return (
-    <section id="faq" className="py-24 bg-secondary/50">
-      <div className="container mx-auto max-w-3xl">
+    <section id="faq" className="py-12 bg-secondary/50">
+      <div className="container mmx-auto max-w-3xl">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -44,10 +44,10 @@ const FAQSection = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="inline-block px-4 py-1.5 rounded-full bg-solar-gold/10 text-solar-gold text-sm font-semibold mb-4">
+          <span className="inline-block px-6 py-2.5 rounded-full bg-solar-gold/10 text-solar-gold text-sm font-semibold mb-4">
             FAQ
           </span>
-          <h2 className="text-3xl sm:text-4xl font-display font-bold text-foreground mb-4">
+          <h2 className="text-3xl sm:text-4xl font-poppins  font-semibold text-foreground mb-4">
             Frequently Asked <span className="text-gradient-gold">Questions</span>
           </h2>
         </motion.div>
@@ -65,10 +65,10 @@ const FAQSection = () => {
                 value={`item-${i}`}
                 className="bg-card rounded-xl border border-border px-6 shadow-card"
               >
-                <AccordionTrigger className="text-left font-display font-semibold text-foreground hover:no-underline">
+                <AccordionTrigger className="text-left font-poppins text-foreground hover:no-underline">
                   {faq.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground leading-relaxed">
+                <AccordionContent className="text-muted-foreground font-sans  leading-relaxed">
                   {faq.a}
                 </AccordionContent>
               </AccordionItem>

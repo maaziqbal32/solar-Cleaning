@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-solar.jpg";
 
 const badges = [
-  { icon: Shield, text: "Insured & Certified" },
   { icon: Leaf, text: "Eco-Friendly" },
   { icon: Zap, text: "30% More Efficiency" },
 ];
@@ -39,9 +38,9 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
-            className="text-4xl sm:text-5xl lg:text-7xl font-display font-semibold leading-tight mb-6"
+            className="text-4xl sm:text-5xl lg:text-7xl font-display font-semibold  mb-6"
           >
-            <span className="text-primary-foreground font-poppins">Maximize Your</span>
+            <span className="text-primary-foreground font-sans">Maximize Your</span>
             <br />
             <span className="text-gradient-gold font-sans">Solar Investment</span>
           </motion.h1>

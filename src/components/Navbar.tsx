@@ -26,25 +26,22 @@ const Navbar = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className="fixed top-0 left-0 right-0 z-50 bg-glass border-b border-border"
+      className=" top-0 left-0 right-0 z-50 bg-glass border-b border-border"
     >
-      <div className="container mx-auto flex items-center justify-between py-4">
-        <button onClick={() => scrollTo("#home")} className="flex items-center gap-2 group">
-          <div className="w-10 h-10 rounded-lg bg-gold-gradient flex items-center justify-center shadow-gold">
-            <Sun className="w-5 h-5 text-primary-foreground" />
-          </div>
-          <span className="text-xl font-display font-bold text-foreground">
-            Solar<span className="text-gradient-gold">Shine</span>
-          </span>
-        </button>
-
-        {/* Desktop */}
-        <div className="hidden lg:flex items-center gap-8">
+      <div className="container mx-auto flex items-center justify-between py-4 px-4 sm:px-6 lg:px-8">
+        <img
+          onClick={() => scrollTo("#home")}
+          className="w-auto h-12 object-contain"
+          src="/solar-logo.svg"
+          alt="solar-logo"
+        />
+        {/* Desktop Navigation */}
+        <div className="hidden lg:flex flex-1 justify-center items-center gap-12 pl-12">
           {navLinks.map((link) => (
             <button
               key={link.href}
               onClick={() => scrollTo(link.href)}
-              className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors relative group"
+              className="text-base font-medium hover:text-foreground transition-colors relative group"
             >
               {link.label}
               <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-solar-gold group-hover:w-full transition-all duration-300" />
@@ -52,8 +49,12 @@ const Navbar = () => {
           ))}
         </div>
 
-        <div className="hidden lg:flex items-center gap-3">
-          <a href="tel:+923094562766" className="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
+        {/* Desktop Contact */}
+        <div className="hidden lg:flex items-center gap-3 shrink-0">
+          <a
+            href="tel:+923094562766"
+            className="border border-gray-500 rounded flex items-center gap-2 text-sm font-medium hover:rounded-none transition-colors px-3 py-2"
+          >
             <Phone className="w-4 h-4" />
             +92 309 4562766
           </a>
@@ -80,7 +81,7 @@ const Navbar = () => {
             exit={{ opacity: 0, height: 0 }}
             className="lg:hidden bg-card border-t border-border overflow-hidden"
           >
-            <div className="container mx-auto py-4 flex flex-col gap-3">
+            <div className="px-4 sm:px-6 py-4 flex flex-col gap-3">
               {navLinks.map((link) => (
                 <button
                   key={link.href}
@@ -90,9 +91,10 @@ const Navbar = () => {
                   {link.label}
                 </button>
               ))}
+              {/* Responsive button */}
               <Button
                 onClick={() => scrollTo("#contact")}
-                className="bg-gold-gradient text-primary font-semibold shadow-gold mt-2"
+                className="bg-gold-gradient text-primary font-semibold shadow-gold mt-2 w-full whitespace-normal h-auto py-3 px-4 text-sm sm:text-base"
               >
                 Get Free Quote
               </Button>

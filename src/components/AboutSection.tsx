@@ -11,7 +11,7 @@ const stats = [
 
 const AboutSection = () => {
   return (
-    <section id="about" className="py-24 bg-secondary/50 overflow-hidden">
+    <section id="about" className="py-12 bg-secondary/50 overflow-hidden">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-14 items-center">
 
@@ -53,18 +53,18 @@ const AboutSection = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <span className="inline-block px-4 py-1.5 rounded-full bg-solar-gold/10 text-solar-gold text-sm font-semibold mb-4">
-              About SolarShine
+            <span className="inline-block px-6 py-2.5 rounded-full bg-solar-gold/10 text-solar-gold text-sm font-semibold mb-4">
+              About Cleaning Hub
             </span>
 
-            <h2 className="text-3xl sm:text-4xl font-display font-bold text-foreground mb-6">
+            <h2 className="text-3xl sm:text-4xl  font-bold text-foreground mb-6 font-poppins">
               Committed to <span className="text-gradient-gold">Clean Energy</span>
             </h2>
 
             <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-              SolarShine provides professional solar panel cleaning services
-              designed to maximize energy efficiency and extend the life of
-              your solar system.
+              Cleaning Hub provides professional cleaning services
+              designed to maximize cleanliness and maintain the condition of
+              your property.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-10">
@@ -90,7 +90,7 @@ const AboutSection = () => {
                   <p className="text-xl font-display font-bold text-foreground">
                     {stat.value}
                   </p>
-                  <p className="text-xs text-muted-foreground">{stat.label}</p>
+                  <p className="text-sm whitespace-nowrap text-muted-foreground">{stat.label}</p>
                 </motion.div>
               ))}
             </div>

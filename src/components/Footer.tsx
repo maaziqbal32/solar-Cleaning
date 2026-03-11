@@ -6,18 +6,15 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-primary py-16">
+    <footer className="bg-black py-10">
       <div className="container mx-auto">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-gold-gradient flex items-center justify-center">
-                <Sun className="w-5 h-5 text-primary" />
-              </div>
-              <span className="text-xl font-display font-bold text-primary-foreground">SolarShine</span>
+              <img  className="w-auto h-12 object-contain" src="/footer-final.png" alt="footer-logo" />
             </div>
-            <p className="text-primary-foreground/60 text-sm leading-relaxed">
+            <p className="text-white text-sm leading-relaxed">
               Professional solar panel & building cleaning services. Trusted by 2,000+ clients nationwide.
             </p>
           </div>
@@ -30,7 +27,7 @@ const Footer = () => {
                 <li key={href}>
                   <button
                     onClick={() => scrollTo(href)}
-                    className="text-sm text-primary-foreground/60 hover:text-solar-gold transition-colors"
+                    className="text-sm text-white hover:text-solar-gold transition-colors"
                   >
                     {href.replace("#", "").charAt(0).toUpperCase() + href.replace("#", "").slice(1)}
                   </button>
@@ -42,7 +39,7 @@ const Footer = () => {
           {/* Services */}
           <div>
             <h4 className="font-display font-bold text-primary-foreground mb-4">Services</h4>
-            <ul className="space-y-2 text-sm text-primary-foreground/60">
+            <ul className="space-y-3 text-sm text-white">
               <li>Solar Panel Cleaning</li>
               <li>Window Cleaning</li>
               <li>Building Facade Cleaning</li>
@@ -68,8 +65,8 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-primary-foreground/10 pt-8 text-center">
-          <p className="text-sm text-primary-foreground/40">
-            © {new Date().getFullYear()} SolarShine. All rights reserved.
+          <p className="text-sm text-white">
+            © {new Date().getFullYear()} Cleaning Hub. All rights reserved.
           </p>
         </div>
       </div>
